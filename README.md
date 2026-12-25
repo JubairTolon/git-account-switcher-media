@@ -1,3 +1,3 @@
-# Git Account Switcher media
+# Easy Git Switcher media
 
-The guide picture shown on the page of the Git Account Switcher extension for VS Code. The accounts in it are made up.
+The pictures shown on the page of the Easy Git Switcher extension for VS Code. The accounts in them are made up.
